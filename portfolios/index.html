@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Landing Pages Collection</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0F172A;
+            color: #F8FAFC;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 0 60px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #6366F1, #EC4899, #F59E0B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: #94A3B8;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+            padding-bottom: 80px;
+        }
+
+        .card {
+            background: #1E293B;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            border: 1px solid #334155;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .card-preview {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-preview::after {
+            content: 'View Demo →';
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0,0,0,0.7);
+            font-size: 1.1rem;
+            font-weight: 600;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .card:hover .card-preview::after {
+            opacity: 1;
+        }
+
+        .card-body {
+            padding: 24px;
+        }
+
+        .card-body h2 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .card-body p {
+            color: #94A3B8;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 12px;
+        }
+
+        .doctor .card-preview { background: linear-gradient(135deg, #0D9488, #134E4A); }
+        .doctor .tag { background: rgba(13,148,136,0.2); color: #5EEAD4; }
+
+        .saas .card-preview { background: linear-gradient(135deg, #6366F1, #4F46E5); }
+        .saas .tag { background: rgba(99,102,241,0.2); color: #A78BFA; }
+
+        .ecommerce .card-preview { background: linear-gradient(135deg, #E11D48, #9F1239); }
+        .ecommerce .tag { background: rgba(225,29,72,0.2); color: #FB7185; }
+
+        .agency .card-preview { background: linear-gradient(135deg, #10B981, #F472B6); }
+        .agency .tag { background: rgba(16,185,129,0.2); color: #6EE7B7; }
+
+        .restaurant .card-preview { background: linear-gradient(135deg, #7C2D12, #D97706); }
+        .restaurant .tag { background: rgba(217,119,6,0.2); color: #FCD34D; }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #1E293B;
+            color: #64748B;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Portfolio Landing Pages</h1>
+            <p>A collection of 5 beautifully designed landing pages, each with unique style guides and color palettes.</p>
+        </header>
+
+        <div class="grid">
+            <a href="doctor/" class="card doctor">
+                <div class="card-preview">&#129657;</div>
+                <div class="card-body">
+                    <h2>Doctor / Medical</h2>
+                    <p>Clean, trustworthy medical portfolio for Dr. Sarah Mitchell - a board-certified cardiologist. Teal & white palette.</p>
+                    <span class="tag">Healthcare</span>
+                </div>
+            </a>
+
+            <a href="saas/" class="card saas">
+                <div class="card-preview">&#9670;</div>
+                <div class="card-body">
+                    <h2>SaaS Platform</h2>
+                    <p>Modern dark-mode SaaS landing page for CloudSync - an intelligent automation platform. Indigo & purple palette.</p>
+                    <span class="tag">Technology</span>
+                </div>
+            </a>
+
+            <a href="ecommerce/" class="card ecommerce">
+                <div class="card-preview">&#128717;</div>
+                <div class="card-body">
+                    <h2>E-Commerce Fashion</h2>
+                    <p>Elegant fashion e-commerce landing page for LUXE - a premium fashion store. Coral & gold palette.</p>
+                    <span class="tag">Retail</span>
+                </div>
+            </a>
+
+            <a href="creative-agency/" class="card agency">
+                <div class="card-preview">&#10024;</div>
+                <div class="card-body">
+                    <h2>Creative Agency</h2>
+                    <p>Edgy dark portfolio for NEON STUDIO - a digital creative agency. Dark with neon green & pink accents.</p>
+                    <span class="tag">Design</span>
+                </div>
+            </a>
+
+            <a href="restaurant/" class="card restaurant">
+                <div class="card-preview">&#127860;</div>
+                <div class="card-body">
+                    <h2>Restaurant</h2>
+                    <p>Luxurious landing page for La Maison - an upscale French restaurant. Burgundy & cream palette.</p>
+                    <span class="tag">Food & Dining</span>
+                </div>
+            </a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Portfolio Landing Pages Collection. Built with HTML & CSS.</p>
+        </footer>
+    </div>
+</body>
+</html>

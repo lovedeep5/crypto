@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Premium Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Section 1: Navigation -->
+    <nav class="navbar">
+        <div class="container nav-grid">
+            <div class="nav-left">
+                <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+                <ul class="nav-links">
+                    <li><a href="#categories">Shop</a></li>
+                    <li><a href="#new-arrivals">New In</a></li>
+                    <li><a href="#bestsellers">Best Sellers</a></li>
+                    <li><a href="#lookbook">Lookbook</a></li>
+                </ul>
+            </div>
+            <a href="#" class="logo">LUXE</a>
+            <div class="nav-right">
+                <a href="#" class="nav-icon">&#128269;</a>
+                <a href="#" class="nav-icon">&#9829;</a>
+                <a href="#" class="nav-icon cart-icon">&#128722; <span class="cart-count">3</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 2: Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="sale-badge">Spring Collection 2026</span>
+                <h1>Elevate Your <em>Everyday</em> Style</h1>
+                <p>Discover curated collections that blend timeless elegance with modern sophistication. Premium quality, effortless style.</p>
+                <div class="hero-actions">
+                    <a href="#categories" class="btn btn-primary">Shop Collection</a>
+                    <a href="#bestsellers" class="btn btn-outline">View Best Sellers</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Brand Story -->
+    <section class="brand-story" id="about">
+        <div class="container story-grid">
+            <div class="story-image">
+                <div class="image-box">
+                    <span>Est. 2018</span>
+                </div>
+            </div>
+            <div class="story-content">
+                <span class="section-tag">Our Story</span>
+                <h2>Crafted with <em>Purpose</em></h2>
+                <p>LUXE was born from a simple belief: everyone deserves to feel extraordinary. We partner with ethical manufacturers and source sustainable materials to create fashion that's beautiful inside and out.</p>
+                <p>From our studios in Milan to your wardrobe, every piece is designed to make you feel confident and connected to something meaningful.</p>
+                <a href="#" class="link-underline">Read Our Full Story &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Collections</span>
+                <h2>Shop by <em>Category</em></h2>
+            </div>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="category-image" style="background: linear-gradient(135deg, #FECDD3, #FDA4AF);">
+                        <span class="category-icon">&#128087;</span>
+                    </div>
+                    <h3>Women</h3>
+                    <span class="category-count">248 items</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-image" style="background: linear-gradient(135deg, #E2E8F0, #CBD5E1);">
+                        <span class="category-icon">&#128084;</span>
+                    </div>
+                    <h3>Men</h3>
+                    <span class="category-count">186 items</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-image" style="background: linear-gradient(135deg, #FDE68A, #FCD34D);">
+                        <span class="category-icon">&#128092;</span>
+                    </div>
+                    <h3>Accessories</h3>
+                    <span class="category-count">124 items</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-image" style="background: linear-gradient(135deg, #C7D2FE, #A5B4FC);">
+                        <span class="category-icon">&#128095;</span>
+                    </div>
+                    <h3>Shoes</h3>
+                    <span class="category-count">97 items</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Best Sellers -->
+    <section class="bestsellers" id="bestsellers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Trending Now</span>
+                <h2>Best <em>Sellers</em></h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image" style="background: #FFF1F2;">
+                        <span class="product-icon">&#128090;</span>
+                        <button class="wishlist-btn">&#9829;</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(128)</span></div>
+                        <h3>Silk Midi Dress</h3>
+                        <div class="product-price">
+                            <span class="current-price">$189</span>
+                            <span class="original-price">$249</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: #F0F9FF;">
+                        <span class="product-icon">&#128085;</span>
+                        <button class="wishlist-btn">&#9829;</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(94)</span></div>
+                        <h3>Tailored Wool Blazer</h3>
+                        <div class="product-price">
+                            <span class="current-price">$299</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: #FFFBEB;">
+                        <span class="product-icon">&#128091;</span>
+                        <button class="wishlist-btn">&#9829;</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(203)</span></div>
+                        <h3>Cashmere Sweater</h3>
+                        <div class="product-price">
+                            <span class="current-price">$159</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: #F5F3FF;">
+                        <span class="product-icon">&#128095;</span>
+                        <button class="wishlist-btn">&#9829;</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(167)</span></div>
+                        <h3>Leather Chelsea Boots</h3>
+                        <div class="product-price">
+                            <span class="current-price">$229</span>
+                            <span class="original-price">$279</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Special Offer -->
+    <section class="special-offer">
+        <div class="container">
+            <div class="offer-box">
+                <span class="offer-tag">Limited Time</span>
+                <h2>Spring Sale: Up to <em>40% Off</em></h2>
+                <p>Use code SPRING40 at checkout. Offer ends April 15, 2026.</p>
+                <a href="#" class="btn btn-white">Shop the Sale</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: New Arrivals -->
+    <section class="new-arrivals" id="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Just Dropped</span>
+                <h2>New <em>Arrivals</em></h2>
+            </div>
+            <div class="arrivals-grid">
+                <div class="arrival-card">
+                    <div class="arrival-image" style="background: #FEF3C7;">
+                        <span class="product-icon">&#128088;</span>
+                        <span class="new-badge">New</span>
+                    </div>
+                    <h3>Linen Wrap Top</h3>
+                    <span class="arrival-price">$89</span>
+                </div>
+                <div class="arrival-card">
+                    <div class="arrival-image" style="background: #ECFDF5;">
+                        <span class="product-icon">&#128086;</span>
+                        <span class="new-badge">New</span>
+                    </div>
+                    <h3>Wide Leg Trousers</h3>
+                    <span class="arrival-price">$129</span>
+                </div>
+                <div class="arrival-card">
+                    <div class="arrival-image" style="background: #FDF2F8;">
+                        <span class="product-icon">&#128092;</span>
+                        <span class="new-badge">New</span>
+                    </div>
+                    <h3>Gold Chain Necklace</h3>
+                    <span class="arrival-price">$69</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Reviews -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Happy Customers</span>
+                <h2>What They <em>Say</em></h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"The quality is unmatched. I've been shopping at LUXE for two years and every piece feels special. The silk dress is my absolute favorite."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">EC</div>
+                        <div>
+                            <strong>Emma Chen</strong>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Fast shipping, beautiful packaging, and the clothes fit perfectly. The cashmere sweater is incredibly soft. LUXE is my go-to store now."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">AT</div>
+                        <div>
+                            <strong>Alex Torres</strong>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"I love that LUXE focuses on sustainability. Knowing my clothes are ethically made makes me feel even better wearing them."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SJ</div>
+                        <div>
+                            <strong>Sofia Johnson</strong>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Lookbook -->
+    <section class="lookbook" id="lookbook">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Inspiration</span>
+                <h2>Style <em>Lookbook</em></h2>
+            </div>
+            <div class="lookbook-grid">
+                <div class="lookbook-item large" style="background: linear-gradient(135deg, #FECDD3, #FCA5A5);">
+                    <span class="lookbook-label">Spring Essentials</span>
+                </div>
+                <div class="lookbook-item" style="background: linear-gradient(135deg, #E0E7FF, #C7D2FE);">
+                    <span class="lookbook-label">Office Chic</span>
+                </div>
+                <div class="lookbook-item" style="background: linear-gradient(135deg, #D1FAE5, #A7F3D0);">
+                    <span class="lookbook-label">Weekend Casual</span>
+                </div>
+                <div class="lookbook-item" style="background: linear-gradient(135deg, #FEF3C7, #FDE68A);">
+                    <span class="lookbook-label">Evening Wear</span>
+                </div>
+                <div class="lookbook-item large" style="background: linear-gradient(135deg, #FCE7F3, #FBCFE8);">
+                    <span class="lookbook-label">Summer Preview</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>Get <em>15% Off</em> Your First Order</h2>
+                <p>Subscribe to our newsletter for exclusive access to new arrivals, sales, and style inspiration.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <span class="newsletter-note">No spam, ever. Unsubscribe anytime.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Store Features -->
+    <section class="store-features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">&#128666;</div>
+                    <h3>Free Shipping</h3>
+                    <p>On all orders over $100</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">&#128260;</div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day hassle-free returns</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">&#128274;</div>
+                    <h3>Secure Payment</h3>
+                    <p>256-bit SSL encryption</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">&#128172;</div>
+                    <h3>24/7 Support</h3>
+                    <p>Chat, email, or phone</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 12: Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">LUXE</a>
+                    <p>Premium fashion for the modern individual. Ethically made, beautifully designed.</p>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Pinterest</a>
+                        <a href="#">TikTok</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Shoes</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUXE. All rights reserved.</p>
+                <div class="payment-icons">Visa &bull; Mastercard &bull; Amex &bull; PayPal &bull; Apple Pay</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-toggle').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>

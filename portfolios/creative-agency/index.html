@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEON STUDIO — Creative Digital Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       1. NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo">NEON<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#work" class="nav__link">Work</a></li>
+        <li><a href="#team" class="nav__link">Team</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Let's Talk</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       2. HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__noise"></div>
+    <div class="container hero__inner">
+      <div class="hero__eyebrow">
+        <span class="hero__dot"></span>
+        <span>Creative &amp; Digital Agency — Est. 2018</span>
+      </div>
+      <h1 class="hero__headline">
+        We Build<br />
+        <span class="hero__gradient-text">Brands That</span><br />
+        Can't Be Ignored.
+      </h1>
+      <p class="hero__sub">
+        Neon Studio is where bold ideas collide with meticulous craft.<br class="br-desktop" />
+        Strategy, design, and technology — fused into one relentless force.
+      </p>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--primary">View Our Work</a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       3. ABOUT / MANIFESTO
+  ═══════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <p class="section-label">/ About Us</p>
+        <h2 class="section-title">We Don't Follow<br /><span class="text-gradient">Trends. We Set Them.</span></h2>
+        <p class="about__body">
+          Founded in 2018 in the heart of New York, Neon Studio was built on a single premise: the world doesn't need another agency — it needs a creative partner that genuinely gives a damn. We blend brand strategy, UI/UX design, motion, and development into cohesive digital experiences that resonate, convert, and endure.
+        </p>
+        <p class="about__body">
+          We work with founders, Fortune 500s, and anyone bold enough to demand more from their digital presence. Uncomfortable with average? Good. So are we.
+        </p>
+      </div>
+      <div class="about__stats">
+        <div class="stat-card">
+          <span class="stat-card__number" data-target="230">0</span>
+          <span class="stat-card__suffix">+</span>
+          <span class="stat-card__label">Projects Delivered</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__number" data-target="98">0</span>
+          <span class="stat-card__suffix">%</span>
+          <span class="stat-card__label">Client Satisfaction</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__number" data-target="47">0</span>
+          <span class="stat-card__suffix"></span>
+          <span class="stat-card__label">Industry Awards</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__number" data-target="12">0</span>
+          <span class="stat-card__suffix"></span>
+          <span class="stat-card__label">Countries Reached</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       4. SERVICES
+  ═══════════════════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">/ What We Do</p>
+        <h2 class="section-title">Full-Spectrum<br /><span class="text-gradient">Creative Services</span></h2>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="8" width="40" height="32" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M4 16h40" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="12" r="1.5" fill="currentColor"/><circle cx="16" cy="12" r="1.5" fill="currentColor"/><circle cx="22" cy="12" r="1.5" fill="currentColor"/><path d="M14 28h20M14 34h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <span class="service-card__num">01</span>
+          <h3 class="service-card__title">Branding</h3>
+          <p class="service-card__desc">Logo design, brand identity systems, visual language, and style guides that make you unforgettable across every touchpoint.</p>
+          <a href="#contact" class="service-card__link">Start a project →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 36L20 24L28 32L38 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="4" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="20" r="3" fill="currentColor"/></svg>
+          </div>
+          <span class="service-card__num">02</span>
+          <h3 class="service-card__title">Web Design</h3>
+          <p class="service-card__desc">Pixel-perfect websites engineered for performance, accessibility, and conversion — built to load fast and look flawless.</p>
+          <a href="#contact" class="service-card__link">Start a project →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="6" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M16 34v8M32 34v8M10 42h28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M18 20l4 4 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="service-card__num">03</span>
+          <h3 class="service-card__title">UI/UX Design</h3>
+          <p class="service-card__desc">User research, wireframes, prototypes, and polished interfaces that turn complex problems into intuitive, delightful experiences.</p>
+          <a href="#contact" class="service-card__link">Start a project →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/><path d="M24 6v36M6 24h36" stroke="currentColor" stroke-width="2"/><path d="M24 6C18 12 15 18 15 24s3 12 9 18M24 6c6 6 9 12 9 18s-3 12-9 18" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <span class="service-card__num">04</span>
+          <h3 class="service-card__title">Motion Design</h3>
+          <p class="service-card__desc">2D/3D animation, micro-interactions, and video production that breathe life into your brand and captivate audiences.</p>
+          <a href="#contact" class="service-card__link">Start a project →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 14h32M8 24h20M8 34h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="38" cy="34" r="6" stroke="currentColor" stroke-width="2.5"/><path d="M36 34l1.5 1.5L40 32" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="service-card__num">05</span>
+          <h3 class="service-card__title">Strategy</h3>
+          <p class="service-card__desc">Market analysis, brand positioning, go-to-market roadmaps, and content strategy grounded in data and driven by insight.</p>
+          <a href="#contact" class="service-card__link">Start a project →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 20l-6 4 6 4M32 20l6 4-6 4M22 32l4-16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="8" width="40" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <span class="service-card__num">06</span>
+          <h3 class="service-card__title">Development</h3>
+          <p class="service-card__desc">Front-end and full-stack engineering with React, Next.js, and headless CMS — scalable, secure, and production-ready code.</p>
+          <a href="#contact" class="service-card__link">Start a project →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       5. SELECTED WORK / PORTFOLIO
+  ═══════════════════════════════════════════ -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">/ Selected Work</p>
+        <h2 class="section-title">Projects That<br /><span class="text-gradient">Made Noise</span></h2>
+      </div>
+      <div class="work__grid">
+
+        <article class="project-card project-card--large">
+          <div class="project-card__img project-card__img--1">
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-inner">
+                <span class="project-card__year">2025</span>
+                <h3 class="project-card__title">Vanta Finance</h3>
+                <p class="project-card__desc">Complete brand identity and web platform for a next-gen fintech startup disrupting personal investing.</p>
+                <a href="#" class="project-card__link">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__meta">
+            <div class="project-card__tags">
+              <span class="tag">Branding</span>
+              <span class="tag">Web Design</span>
+              <span class="tag">Development</span>
+            </div>
+            <span class="project-card__arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--2">
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-inner">
+                <span class="project-card__year">2024</span>
+                <h3 class="project-card__title">Orbit Labs</h3>
+                <p class="project-card__desc">SaaS product design for an AI-powered workflow automation platform used by 50k+ users.</p>
+                <a href="#" class="project-card__link">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__meta">
+            <div class="project-card__tags">
+              <span class="tag">UI/UX</span>
+              <span class="tag">Strategy</span>
+            </div>
+            <span class="project-card__arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--3">
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-inner">
+                <span class="project-card__year">2024</span>
+                <h3 class="project-card__title">Pulse Apparel</h3>
+                <p class="project-card__desc">E-commerce experience and visual identity for a streetwear brand with a cult following.</p>
+                <a href="#" class="project-card__link">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__meta">
+            <div class="project-card__tags">
+              <span class="tag">Branding</span>
+              <span class="tag">Motion</span>
+            </div>
+            <span class="project-card__arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--large">
+          <div class="project-card__img project-card__img--4">
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-inner">
+                <span class="project-card__year">2023</span>
+                <h3 class="project-card__title">Helix Health</h3>
+                <p class="project-card__desc">Digital transformation of a healthcare provider — UX research, design system, and patient portal rebuild.</p>
+                <a href="#" class="project-card__link">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__meta">
+            <div class="project-card__tags">
+              <span class="tag">UI/UX</span>
+              <span class="tag">Development</span>
+              <span class="tag">Strategy</span>
+            </div>
+            <span class="project-card__arrow">↗</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       6. PROCESS
+  ═══════════════════════════════════════════ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">/ How We Work</p>
+        <h2 class="section-title">Our Four-Step<br /><span class="text-gradient">Proven Process</span></h2>
+      </div>
+      <div class="process__steps">
+
+        <div class="process-step">
+          <div class="process-step__number">01</div>
+          <div class="process-step__connector"></div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Discover</h3>
+            <p class="process-step__desc">We go deep — stakeholder interviews, competitive audits, audience research, and brand archaeology. No assumptions, only clarity.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__number">02</div>
+          <div class="process-step__connector"></div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Design</h3>
+            <p class="process-step__desc">From strategy and wireframes to high-fidelity visuals and motion prototypes. We design in sprints — fast, collaborative, and iterative.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__number">03</div>
+          <div class="process-step__connector"></div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Develop</h3>
+            <p class="process-step__desc">Clean, semantic, performant code. We engineer with accessibility and scalability in mind — every line intentional, every interaction smooth.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__number">04</div>
+          <div class="process-step__connector"></div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Deliver</h3>
+            <p class="process-step__desc">Launch, QA, handoff, and beyond. We don't disappear post-delivery — we stay to optimize, measure, and evolve with your growth.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       7. TEAM
+  ═══════════════════════════════════════════ -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">/ The People</p>
+        <h2 class="section-title">Meet the Minds<br /><span class="text-gradient">Behind the Craft</span></h2>
+      </div>
+      <div class="team__grid">
+
+        <div class="team-card">
+          <div class="team-card__avatar team-card__avatar--1">
+            <div class="team-card__initials">AK</div>
+          </div>
+          <div class="team-card__info">
+            <h3 class="team-card__name">Alex Kim</h3>
+            <p class="team-card__role">Founder &amp; Creative Director</p>
+            <p class="team-card__bio">15 years shaping brands for global companies. Former CD at Wieden+Kennedy. Obsessed with bold type and black coffee.</p>
+            <div class="team-card__social">
+              <a href="#" aria-label="Twitter">𝕏</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Dribbble">dr</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__avatar team-card__avatar--2">
+            <div class="team-card__initials">SR</div>
+          </div>
+          <div class="team-card__info">
+            <h3 class="team-card__name">Sofia Reyes</h3>
+            <p class="team-card__role">Head of UX &amp; Product Design</p>
+            <p class="team-card__bio">User-research evangelist with a background in cognitive psychology. Designed products used by millions across 30+ countries.</p>
+            <div class="team-card__social">
+              <a href="#" aria-label="Twitter">𝕏</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Dribbble">dr</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__avatar team-card__avatar--3">
+            <div class="team-card__initials">MO</div>
+          </div>
+          <div class="team-card__info">
+            <h3 class="team-card__name">Marcus Osei</h3>
+            <p class="team-card__role">Lead Developer &amp; Tech Architect</p>
+            <p class="team-card__bio">Full-stack engineer who believes great code is indistinguishable from great design. Speaker, open-source contributor, night owl.</p>
+            <div class="team-card__social">
+              <a href="#" aria-label="Twitter">𝕏</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__avatar team-card__avatar--4">
+            <div class="team-card__initials">JL</div>
+          </div>
+          <div class="team-card__info">
+            <h3 class="team-card__name">Jade Liu</h3>
+            <p class="team-card__role">Motion Designer &amp; Art Director</p>
+            <p class="team-card__bio">Former animator at Psyop. Turns static design into living, breathing experiences. If it doesn't move, it isn't done.</p>
+            <div class="team-card__social">
+              <a href="#" aria-label="Twitter">𝕏</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Vimeo">vm</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       8. AWARDS & RECOGNITION
+  ═══════════════════════════════════════════ -->
+  <section class="awards" id="awards">
+    <div class="container">
+      <div class="awards__inner">
+        <div class="awards__header">
+          <p class="section-label">/ Recognition</p>
+          <h2 class="section-title">Awards &amp;<br /><span class="text-gradient">Honors</span></h2>
+          <p class="awards__sub">Our work has been recognized by the most respected voices in design and advertising.</p>
+        </div>
+        <div class="awards__list">
+
+          <div class="award-item">
+            <span class="award-item__year">2025</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">Awwwards Site of the Year</span>
+              <span class="award-item__cat">Web Excellence</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+          <div class="award-item">
+            <span class="award-item__year">2025</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">D&amp;AD Yellow Pencil — Branding</span>
+              <span class="award-item__cat">Brand Identity</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+          <div class="award-item">
+            <span class="award-item__year">2024</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">Cannes Lions Silver — Digital Craft</span>
+              <span class="award-item__cat">Interactive Design</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+          <div class="award-item">
+            <span class="award-item__year">2024</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">Communication Arts Interactive Award</span>
+              <span class="award-item__cat">UX / Product</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+          <div class="award-item">
+            <span class="award-item__year">2023</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">FWA Site of the Month × 3</span>
+              <span class="award-item__cat">Web Design</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+          <div class="award-item">
+            <span class="award-item__year">2022</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">One Show Merit — Motion Design</span>
+              <span class="award-item__cat">Motion &amp; Video</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+          <div class="award-item">
+            <span class="award-item__year">2021</span>
+            <div class="award-item__divider"></div>
+            <div class="award-item__info">
+              <span class="award-item__name">Webby Award — Best Visual Design</span>
+              <span class="award-item__cat">Visual Arts</span>
+            </div>
+            <span class="award-item__icon">★</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       9. CLIENT LOGOS
+  ═══════════════════════════════════════════ -->
+  <section class="clients" id="clients">
+    <div class="container">
+      <p class="clients__label">Trusted by forward-thinking companies worldwide</p>
+      <div class="clients__track-wrap">
+        <div class="clients__track">
+          <span class="client-logo">Stripe</span>
+          <span class="client-logo">Figma</span>
+          <span class="client-logo">Notion</span>
+          <span class="client-logo">Linear</span>
+          <span class="client-logo">Vercel</span>
+          <span class="client-logo">Loom</span>
+          <span class="client-logo">Arc</span>
+          <span class="client-logo">Webflow</span>
+          <!-- duplicated for seamless loop -->
+          <span class="client-logo">Stripe</span>
+          <span class="client-logo">Figma</span>
+          <span class="client-logo">Notion</span>
+          <span class="client-logo">Linear</span>
+          <span class="client-logo">Vercel</span>
+          <span class="client-logo">Loom</span>
+          <span class="client-logo">Arc</span>
+          <span class="client-logo">Webflow</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       10. TESTIMONIALS
+  ═══════════════════════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">/ Kind Words</p>
+        <h2 class="section-title">What Our<br /><span class="text-gradient">Clients Say</span></h2>
+      </div>
+      <div class="testimonials__stage">
+        <div class="testimonial" id="testimonialSlide">
+
+          <div class="testimonial__slide active" data-index="0">
+            <blockquote class="testimonial__quote">
+              "Neon Studio didn't just redesign our product — they fundamentally changed how we think about our users. The new platform saw a 340% increase in engagement within the first month. Worth every penny and then some."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar">CE</div>
+              <div class="testimonial__author-info">
+                <span class="testimonial__author-name">Claire Estrada</span>
+                <span class="testimonial__author-role">CEO, Orbit Labs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial__slide" data-index="1">
+            <blockquote class="testimonial__quote">
+              "Working with the Neon team is like having a secret weapon. They brought creative ideas we never would have thought of, executed them flawlessly, and delivered two weeks ahead of schedule. Absolute legends."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar">DM</div>
+              <div class="testimonial__author-info">
+                <span class="testimonial__author-name">Damian Morrow</span>
+                <span class="testimonial__author-role">Co-Founder, Vanta Finance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial__slide" data-index="2">
+            <blockquote class="testimonial__quote">
+              "Our rebrand with Neon Studio was the best business decision we made all year. The new identity captured exactly who we are — bold, progressive, and zero compromise. The feedback from customers has been overwhelming."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar">TP</div>
+              <div class="testimonial__author-info">
+                <span class="testimonial__author-name">Tanya Park</span>
+                <span class="testimonial__author-role">CMO, Pulse Apparel</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testimonial__nav">
+          <button class="testimonial__dot active" data-slide="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial__dot" data-slide="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial__dot" data-slide="2" aria-label="Testimonial 3"></button>
+        </div>
+        <div class="testimonial__arrows">
+          <button class="testimonial__arrow" id="prevTestimonial" aria-label="Previous">←</button>
+          <button class="testimonial__arrow" id="nextTestimonial" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       11. CONTACT / LET'S TALK
+  ═══════════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__bg-glow"></div>
+    <div class="container contact__inner">
+      <div class="contact__text">
+        <p class="section-label">/ Get In Touch</p>
+        <h2 class="contact__title">Let's Build<br /><span class="text-gradient">Something Iconic.</span></h2>
+        <p class="contact__sub">Tell us about your project. We'll get back to you within 24 hours with a plan of attack.</p>
+        <div class="contact__info">
+          <div class="contact__info-item">
+            <span class="contact__info-label">Email</span>
+            <a href="mailto:hello@neonstudio.io" class="contact__info-value">hello@neonstudio.io</a>
+          </div>
+          <div class="contact__info-item">
+            <span class="contact__info-label">Phone</span>
+            <a href="tel:+12125550180" class="contact__info-value">+1 (212) 555-0180</a>
+          </div>
+          <div class="contact__info-item">
+            <span class="contact__info-label">Location</span>
+            <span class="contact__info-value">New York, NY · Remote Worldwide</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name *</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address *</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="jane@company.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="company" class="form-label">Company / Project</label>
+          <input type="text" id="company" name="company" class="form-input" placeholder="Acme Corp" />
+        </div>
+        <div class="form-group">
+          <label for="service" class="form-label">Service Needed *</label>
+          <select id="service" name="service" class="form-input form-select" required>
+            <option value="" disabled selected>Select a service...</option>
+            <option value="branding">Branding</option>
+            <option value="web-design">Web Design</option>
+            <option value="ui-ux">UI/UX Design</option>
+            <option value="motion">Motion Design</option>
+            <option value="strategy">Strategy</option>
+            <option value="development">Development</option>
+            <option value="full-project">Full Project Collaboration</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message" class="form-label">Tell Us About Your Project *</label>
+          <textarea id="message" name="message" class="form-input form-textarea" placeholder="Share your vision, timeline, and any challenges you're facing..." rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          <span>Send Message</span>
+          <span class="btn__arrow">→</span>
+        </button>
+        <p class="form-note">We respect your privacy and will never share your information.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       12. FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">NEON<span>.</span></a>
+          <p class="footer__tagline">Crafting the future of digital brands.<br />One bold idea at a time.</p>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__nav-col">
+            <span class="footer__nav-heading">Work</span>
+            <a href="#work">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#process">Process</a>
+            <a href="#awards">Awards</a>
+          </div>
+          <div class="footer__nav-col">
+            <span class="footer__nav-heading">Studio</span>
+            <a href="#about">About</a>
+            <a href="#team">Team</a>
+            <a href="#testimonials">Clients</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer__nav-col">
+            <span class="footer__nav-heading">Connect</span>
+            <a href="#" target="_blank" rel="noopener">Twitter / X</a>
+            <a href="#" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#" target="_blank" rel="noopener">Dribbble</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 Neon Studio LLC. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       JAVASCRIPT
+  ═══════════════════════════════════════════ -->
+  <script>
+    /* ── Sticky Nav on Scroll ── */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 40);
+    });
+
+    /* ── Mobile Hamburger Toggle ── */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('nav__links--open');
+      hamburger.classList.toggle('nav__hamburger--open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+    // Close menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('nav__links--open');
+        hamburger.classList.remove('nav__hamburger--open');
+        hamburger.setAttribute('aria-expanded', false);
+      });
+    });
+
+    /* ── Smooth Scroll ── */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 72;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* ── Counter Animation ── */
+    function animateCounter(el) {
+      const target = parseInt(el.dataset.target, 10);
+      const duration = 1800;
+      const start = performance.now();
+      function step(now) {
+        const elapsed = now - start;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(eased * target);
+        if (progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.stat-card__number').forEach(el => counterObserver.observe(el));
+
+    /* ── Scroll-In Reveal ── */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll(
+      '.service-card, .project-card, .process-step, .team-card, .award-item, .stat-card'
+    ).forEach(el => {
+      el.classList.add('reveal');
+      revealObserver.observe(el);
+    });
+
+    /* ── Testimonial Slider ── */
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.testimonial__slide');
+    const dots   = document.querySelectorAll('.testimonial__dot');
+
+    function goToSlide(idx) {
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+      currentSlide = (idx + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+
+    document.getElementById('nextTestimonial').addEventListener('click', () => goToSlide(currentSlide + 1));
+    document.getElementById('prevTestimonial').addEventListener('click', () => goToSlide(currentSlide - 1));
+    dots.forEach(dot => dot.addEventListener('click', () => goToSlide(parseInt(dot.dataset.slide, 10))));
+
+    // Auto-advance
+    let autoSlide = setInterval(() => goToSlide(currentSlide + 1), 6000);
+    document.querySelector('.testimonials__stage').addEventListener('mouseenter', () => clearInterval(autoSlide));
+    document.querySelector('.testimonials__stage').addEventListener('mouseleave', () => {
+      autoSlide = setInterval(() => goToSlide(currentSlide + 1), 6000);
+    });
+
+    /* ── Contact Form ── */
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"] span:first-child');
+      const original = btn.textContent;
+      btn.textContent = 'Message Sent! ✓';
+      this.querySelector('button[type="submit"]').style.background = 'linear-gradient(135deg, #059669, #10B981)';
+      setTimeout(() => {
+        btn.textContent = original;
+        this.querySelector('button[type="submit"]').style.background = '';
+        this.reset();
+      }, 3500);
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Maison - Fine French Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Section 1: Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-links nav-left">
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#chef">Our Chef</a></li>
+                <li><a href="#events">Events</a></li>
+            </ul>
+            <a href="#" class="logo">La Maison</a>
+            <ul class="nav-links nav-right-links">
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#location">Visit</a></li>
+                <li><a href="#reservations" class="btn btn-primary">Reserve</a></li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+        </div>
+    </nav>
+
+    <!-- Section 2: Hero -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-tagline">Est. 2015 &bull; New York</span>
+            <h1>Where Culinary Art Meets <em>Passion</em></h1>
+            <p>An exquisite French dining experience crafted with seasonal ingredients, time-honored techniques, and a modern sensibility.</p>
+            <div class="hero-actions">
+                <a href="#reservations" class="btn btn-primary btn-lg">Reserve a Table</a>
+                <a href="#menu" class="btn btn-outline-light btn-lg">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Welcome / About -->
+    <section class="welcome" id="about">
+        <div class="container welcome-grid">
+            <div class="welcome-content">
+                <span class="section-tag">Our Story</span>
+                <h2>A Tradition of <em>Excellence</em></h2>
+                <p>La Maison was founded with a singular vision: to bring the soul of French cuisine to the heart of New York. Every dish tells a story of heritage, craftsmanship, and an unwavering commitment to quality.</p>
+                <p>From our hand-selected wines to our seasonal tasting menus, we invite you to experience dining as it was meant to be - intimate, extraordinary, and unforgettable.</p>
+                <div class="welcome-signature">
+                    <em>Chef Laurent Dubois</em>
+                    <span>Executive Chef & Founder</span>
+                </div>
+            </div>
+            <div class="welcome-image">
+                <div class="image-placeholder">
+                    <span class="placeholder-icon">&#127860;</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Signature Dishes -->
+    <section class="dishes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Signature</span>
+                <h2>Chef's <em>Selection</em></h2>
+                <p>Our most celebrated creations, perfected over years of culinary exploration</p>
+            </div>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #FEF3C7, #FDE68A);">
+                        <span class="dish-icon">&#129367;</span>
+                    </div>
+                    <div class="dish-info">
+                        <div class="dish-header">
+                            <h3>Foie Gras Terrine</h3>
+                            <span class="dish-price">$42</span>
+                        </div>
+                        <p>House-made terrine with Sauternes jelly, toasted brioche, and fig compote</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #FEE2E2, #FECACA);">
+                        <span class="dish-icon">&#129385;</span>
+                    </div>
+                    <div class="dish-info">
+                        <div class="dish-header">
+                            <h3>Wagyu Beef Tenderloin</h3>
+                            <span class="dish-price">$68</span>
+                        </div>
+                        <p>A5 Wagyu with truffle potato puree, roasted bone marrow, and red wine jus</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #DBEAFE, #BFDBFE);">
+                        <span class="dish-icon">&#129424;</span>
+                    </div>
+                    <div class="dish-info">
+                        <div class="dish-header">
+                            <h3>Pan-Seared Dover Sole</h3>
+                            <span class="dish-price">$56</span>
+                        </div>
+                        <p>Meunière style with brown butter, capers, lemon, and seasonal vegetables</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #FCE7F3, #FBCFE8);">
+                        <span class="dish-icon">&#127856;</span>
+                    </div>
+                    <div class="dish-info">
+                        <div class="dish-header">
+                            <h3>Grand Marnier Soufflé</h3>
+                            <span class="dish-price">$24</span>
+                        </div>
+                        <p>Classic French soufflé with Grand Marnier, vanilla crème anglaise</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Full Menu -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Carte</span>
+                <h2>Our <em>Menu</em></h2>
+            </div>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="starters">Starters</button>
+                <button class="tab-btn" data-tab="mains">Main Courses</button>
+                <button class="tab-btn" data-tab="desserts">Desserts</button>
+                <button class="tab-btn" data-tab="wines">Wines</button>
+            </div>
+            <div class="menu-content">
+                <div class="tab-panel active" id="starters">
+                    <div class="menu-item"><div><h3>French Onion Soup</h3><p>Caramelized onions, Gruyère crouton, beef consommé</p></div><span class="menu-price">$18</span></div>
+                    <div class="menu-item"><div><h3>Escargots de Bourgogne</h3><p>Burgundy snails with garlic-herb butter</p></div><span class="menu-price">$22</span></div>
+                    <div class="menu-item"><div><h3>Tuna Tartare</h3><p>Yellowfin tuna, avocado, sesame, ginger soy</p></div><span class="menu-price">$26</span></div>
+                    <div class="menu-item"><div><h3>Beet & Goat Cheese Salad</h3><p>Roasted beets, chèvre, candied walnuts, honey vinaigrette</p></div><span class="menu-price">$19</span></div>
+                </div>
+                <div class="tab-panel" id="mains">
+                    <div class="menu-item"><div><h3>Duck Confit</h3><p>Slow-cooked duck leg, lentils du Puy, cherry gastrique</p></div><span class="menu-price">$44</span></div>
+                    <div class="menu-item"><div><h3>Rack of Lamb</h3><p>Herb-crusted lamb, ratatouille, rosemary jus</p></div><span class="menu-price">$52</span></div>
+                    <div class="menu-item"><div><h3>Lobster Thermidor</h3><p>Maine lobster, cognac cream, Gruyère gratin</p></div><span class="menu-price">$62</span></div>
+                    <div class="menu-item"><div><h3>Coq au Vin</h3><p>Braised chicken, Burgundy wine, pearl onions, mushrooms</p></div><span class="menu-price">$38</span></div>
+                </div>
+                <div class="tab-panel" id="desserts">
+                    <div class="menu-item"><div><h3>Crème Brûlée</h3><p>Madagascar vanilla, caramelized sugar</p></div><span class="menu-price">$16</span></div>
+                    <div class="menu-item"><div><h3>Tarte Tatin</h3><p>Caramelized apple tart, crème fraîche</p></div><span class="menu-price">$18</span></div>
+                    <div class="menu-item"><div><h3>Chocolate Fondant</h3><p>Valrhona dark chocolate, salted caramel ice cream</p></div><span class="menu-price">$20</span></div>
+                    <div class="menu-item"><div><h3>Cheese Selection</h3><p>Artisan French cheeses, honeycomb, crackers</p></div><span class="menu-price">$24</span></div>
+                </div>
+                <div class="tab-panel" id="wines">
+                    <div class="menu-item"><div><h3>Château Margaux 2015</h3><p>Bordeaux, France - Red</p></div><span class="menu-price">$320</span></div>
+                    <div class="menu-item"><div><h3>Puligny-Montrachet 2019</h3><p>Burgundy, France - White</p></div><span class="menu-price">$145</span></div>
+                    <div class="menu-item"><div><h3>Sancerre, Pascal Jolivet</h3><p>Loire Valley, France - White</p></div><span class="menu-price">$68</span></div>
+                    <div class="menu-item"><div><h3>Châteauneuf-du-Pape 2018</h3><p>Rhône Valley, France - Red</p></div><span class="menu-price">$95</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Chef's Story -->
+    <section class="chef" id="chef">
+        <div class="container chef-grid">
+            <div class="chef-image">
+                <div class="image-placeholder dark">
+                    <span class="placeholder-icon">&#128104;&#8205;&#127859;</span>
+                </div>
+            </div>
+            <div class="chef-content">
+                <span class="section-tag">The Chef</span>
+                <h2>Chef Laurent <em>Dubois</em></h2>
+                <p>Born in Lyon, France, Chef Laurent trained under some of Europe's most celebrated culinary masters before earning two Michelin stars at his Parisian restaurant.</p>
+                <p>After relocating to New York in 2015, he founded La Maison to share his passion for authentic French cuisine with an international audience. His philosophy: respect the ingredient, honor the tradition, surprise the palate.</p>
+                <div class="chef-awards">
+                    <div class="chef-award">
+                        <strong>2 Michelin Stars</strong>
+                        <span>2020 - Present</span>
+                    </div>
+                    <div class="chef-award">
+                        <strong>James Beard Award</strong>
+                        <span>Best Chef NYC 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Ambiance</span>
+                <h2>A Feast for the <em>Senses</em></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large" style="background: linear-gradient(135deg, #7C2D12, #92400E);">
+                    <span class="gallery-label">Main Dining Room</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #D97706, #B45309);">
+                    <span class="gallery-label">Wine Cellar</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #92400E, #78350F);">
+                    <span class="gallery-label">Private Salon</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #B45309, #A16207);">
+                    <span class="gallery-label">The Bar</span>
+                </div>
+                <div class="gallery-item large" style="background: linear-gradient(135deg, #78350F, #451A03);">
+                    <span class="gallery-label">Chef's Table</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Private Events -->
+    <section class="events" id="events">
+        <div class="container">
+            <div class="events-grid">
+                <div class="events-content">
+                    <span class="section-tag">Private Events</span>
+                    <h2>Celebrate in <em>Style</em></h2>
+                    <p>From intimate dinners to grand celebrations, La Maison offers private dining experiences tailored to your vision.</p>
+                    <ul class="events-features">
+                        <li>Private dining rooms for 10-80 guests</li>
+                        <li>Custom tasting menus by Chef Laurent</li>
+                        <li>Dedicated event coordinator</li>
+                        <li>Curated wine pairings</li>
+                        <li>Floral arrangements & décor</li>
+                    </ul>
+                    <a href="#reservations" class="btn btn-primary">Inquire Now</a>
+                </div>
+                <div class="events-image">
+                    <div class="image-placeholder">
+                        <span class="placeholder-icon">&#127878;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Reviews -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Acclaim</span>
+                <h2>Guest <em>Reviews</em></h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"An absolutely transcendent dining experience. The Wagyu was the best I've ever had, and the wine pairing was perfection. This is what fine dining should be."</p>
+                    <div class="reviewer">
+                        <strong>Robert & Claire M.</strong>
+                        <span>Anniversary Dinner</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Chef Laurent's tasting menu is a journey through the best of French cuisine. Every course was a masterpiece. The soufflé alone is worth the visit."</p>
+                    <div class="reviewer">
+                        <strong>Isabella Torres</strong>
+                        <span>Food Critic, NY Times</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"We hosted our engagement party in the private salon. The team at La Maison made everything seamless and magical. Our guests are still talking about it."</p>
+                    <div class="reviewer">
+                        <strong>Thomas & Sarah L.</strong>
+                        <span>Private Event</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Reservations -->
+    <section class="reservations" id="reservations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Reservations</span>
+                <h2>Reserve Your <em>Table</em></h2>
+                <p>We recommend booking at least one week in advance for dinner service</p>
+            </div>
+            <form class="reservation-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" placeholder="(212) 555-0000">
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Guests</label>
+                        <select>
+                            <option>1 Guest</option>
+                            <option selected>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4 Guests</option>
+                            <option>5 Guests</option>
+                            <option>6+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time</label>
+                        <select>
+                            <option>5:30 PM</option>
+                            <option>6:00 PM</option>
+                            <option>6:30 PM</option>
+                            <option>7:00 PM</option>
+                            <option selected>7:30 PM</option>
+                            <option>8:00 PM</option>
+                            <option>8:30 PM</option>
+                            <option>9:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group full">
+                    <label>Special Requests</label>
+                    <textarea rows="3" placeholder="Allergies, celebrations, seating preferences..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg btn-full">Request Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Section 11: Location & Hours -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="location-grid">
+                <div class="map-placeholder">
+                    <div class="map-box">
+                        <span>&#128205;</span>
+                        <strong>La Maison</strong>
+                        <p>Upper East Side, NYC</p>
+                    </div>
+                </div>
+                <div class="location-info">
+                    <span class="section-tag">Visit Us</span>
+                    <h2>Location & <em>Hours</em></h2>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <strong>Address</strong>
+                            <p>845 Madison Avenue<br>New York, NY 10065</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Dinner Service</strong>
+                            <p>Tuesday - Saturday: 5:30 PM - 10:30 PM<br>Sunday: 5:00 PM - 9:30 PM<br>Monday: Closed</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Lunch (Friday - Sunday)</strong>
+                            <p>12:00 PM - 2:30 PM</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Contact</strong>
+                            <p>Phone: (212) 555-0234<br>Email: reservations@lamaison.nyc</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 12: Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">La Maison</a>
+                    <p>An exquisite French dining experience in the heart of New York City.</p>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Yelp</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#chef">Our Chef</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#events">Private Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Connected</h4>
+                    <p>Receive updates on seasonal menus and exclusive events.</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit" class="btn btn-primary">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Maison. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile toggle
+        document.querySelector('.mobile-toggle').addEventListener('click', () => {
+            document.querySelectorAll('.nav-links').forEach(el => el.classList.toggle('active'));
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Navbar scroll
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Menu tabs
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.tab).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
